@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Music Player</string>
+    <string name="get_started">Começar</string>
+    <string name="explore_songs" translatable="false">Explore Músicas</string>
+    <string name="permission_music" translatable="false">Permissição para Músicas</string>
+</resources>

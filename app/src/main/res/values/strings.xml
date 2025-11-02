@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Music Player</string>
+    <string name="get_started">Get Started</string>
+    <string name="explore_songs" translatable="false">Explore Songs</string>
+    <string name="permission_music" translatable="false">Permission to Musics</string>
+</resources>
